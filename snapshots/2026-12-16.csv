@@ -1,8 +1,8 @@
 id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_round,news,total_points,form
-1,Raya,ARS,GKP,6.2,42.6,a,100,,70,2.0
+1,Raya,ARS,GKP,6.2,42.5,a,100,,70,2.0
 2,Arrizabalaga,ARS,GKP,4.9,0.1,a,,,1,0.2
 3,Meslier,ARS,GKP,4.9,0.0,a,,,0,0.0
-4,Gabriel,ARS,DEF,8.3,29.6,a,,,82,3.2
+4,Gabriel,ARS,DEF,8.3,29.7,a,,,82,3.2
 5,J.Timber,ARS,DEF,6.5,1.6,a,100,,24,2.0
 6,Saliba,ARS,DEF,5.9,1.2,a,100,,5,1.0
 7,Lewis-Skelly,ARS,MID,5.2,0.4,a,,,18,1.0
@@ -13,7 +13,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 12,Saka,ARS,MID,9.4,4.6,i,0,Thigh injury - Expected back 27 Dec,37,0.0
 13,Rice,ARS,MID,7.4,11.8,a,100,,63,2.6
 14,Eze,ARS,MID,6.2,1.2,a,,,34,5.0
-15,Ødegaard,ARS,MID,6.6,16.2,a,,,75,5.0
+15,Ødegaard,ARS,MID,6.6,16.4,a,,,75,5.0
 16,Madueke,ARS,MID,6.2,0.9,a,100,,39,3.4
 17,Merino,ARS,MID,5.6,0.3,a,,,19,1.6
 18,Martinelli,ARS,MID,6.3,0.1,u,0,Has joined Al Hilal permanently,0,0.0
@@ -29,7 +29,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 28,Martinez,CHE,GKP,4.9,3.1,a,100,,32,2.4
 29,M.Bizot,AVL,GKP,4.5,0.1,a,100,,1,0.0
 30,Digne,AVL,DEF,4.5,0.0,u,0,Has joined Paris Saint-Germain permanently,0,0.0
-31,Konsa,ARS,DEF,4.6,18.7,a,100,,62,1.0
+31,Konsa,ARS,DEF,4.6,18.6,a,100,,62,1.0
 32,Cash,AVL,DEF,4.3,3.0,a,100,,24,1.2
 33,Mings,AVL,DEF,4.4,0.3,a,100,,24,1.2
 34,Pau,AVL,DEF,4.4,0.4,a,100,,24,2.8
@@ -38,12 +38,12 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 37,Lindelöf,AVL,DEF,4.5,0.6,d,75,Hamstring injury - 75% chance of playing,32,1.2
 38,A.García,AVL,DEF,4.0,0.9,u,0,Has joined Getafe on loan for the rest of the season,0,0.0
 39,Nedeljkovic,AVL,DEF,4.0,0.1,u,0,Has joined Rangers on loan for the rest of the season,0,0.0
-40,Rogers,CHE,MID,8.0,41.1,a,,,74,4.4
+40,Rogers,CHE,MID,8.0,41.2,a,,,74,4.4
 41,Buendía,AVL,MID,5.7,0.8,a,,,42,2.6
 42,Guessand,CRY,MID,5.3,0.0,a,100,,7,1.0
 43,Tielemans,MUN,MID,5.6,1.1,a,100,,46,3.0
 44,Bailey,AVL,MID,5.4,0.0,u,0,Has joined Olympiakos permanently,0,0.0
-45,McGinn,AVL,MID,5.4,3.8,a,,,56,2.4
+45,McGinn,AVL,MID,5.4,3.7,a,,,56,2.4
 46,Barkley,AVL,MID,4.8,0.2,a,100,,18,0.6
 47,Kamara,AVL,MID,5.0,0.3,a,100,,46,2.4
 48,Onana,AVL,MID,4.9,0.0,i,0,Knee injury - Unknown return date,0,0.0
@@ -58,7 +58,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 57,Petrović,BOU,GKP,4.5,3.7,a,,,47,3.4
 58,Forster,BOU,GKP,3.9,2.9,a,,,0,0.0
 59,Dennis,BOU,GKP,4.0,0.1,u,0,Has joined MK Dons permanently,0,0.0
-60,Hill,BOU,DEF,5.9,11.1,a,,,77,7.0
+60,Hill,BOU,DEF,5.9,11.2,a,,,77,7.0
 61,Truffert,BOU,DEF,5.4,3.4,a,,,46,2.6
 62,Diakité,BOU,DEF,4.9,0.1,a,,,6,0.4
 63,Milosavljević,BOU,DEF,4.9,0.0,a,100,,0,0.0
@@ -66,9 +66,9 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 65,J.Araujo,BOU,DEF,4.4,0.0,i,0,Thigh injury - Unknown return date,0,0.0
 66,Soler,BOU,DEF,4.0,0.2,a,100,,1,0.0
 67,Rayan,BOU,MID,6.3,2.0,a,,,42,2.4
-68,Tavernier,BOU,MID,6.9,36.9,a,,,81,4.6
+68,Tavernier,BOU,MID,6.9,37.0,a,,,81,4.6
 69,Scott,BOU,MID,5.9,2.1,a,100,,40,2.0
-70,Kluivert,BOU,MID,5.9,1.2,a,100,,50,3.8
+70,Kluivert,BOU,MID,5.9,1.3,a,100,,50,3.8
 71,Cook,BOU,MID,4.8,0.1,a,,,21,0.4
 72,Gannon-Doak,BOU,MID,4.7,0.0,a,100,,10,0.6
 73,Adams,BOU,MID,5.0,0.3,a,100,,41,3.0
@@ -77,7 +77,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 76,Tóth.A,BOU,MID,4.8,0.0,i,0,Hamstring injury - Unknown return date,2,0.0
 77,Adli,BOU,MID,4.8,0.0,a,100,,16,1.0
 78,Kroupi.Jr,BOU,MID,7.3,0.8,a,100,,12,1.2
-79,Evanilson,BOU,FWD,6.7,31.3,a,,,80,3.8
+79,Evanilson,BOU,FWD,6.7,31.4,a,,,80,3.8
 80,Enes Ünal,BOU,FWD,5.5,0.0,u,0,Has joined Getafe permanently,0,0.0
 81,Rodríguez,BOU,FWD,6.0,0.2,a,100,,8,0.4
 82,Kelleher,BRE,GKP,5.0,6.4,a,,,67,6.4
@@ -86,13 +86,13 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 85,Van den Berg,BRE,DEF,4.9,0.3,a,100,,39,5.0
 86,Lewis-Potter,BRE,MID,5.6,3.3,a,,,71,6.4
 87,Ajer,BRE,DEF,4.7,6.0,d,75,Illness - 75% chance of playing,66,4.8
-88,Kayode,BRE,DEF,4.5,6.7,a,,,59,5.0
+88,Kayode,BRE,DEF,4.5,6.8,a,,,59,5.0
 89,Henry,BRE,DEF,4.3,0.1,i,0,Hip injury - Unknown return date,1,0.0
 90,Hickey,BRE,DEF,4.4,0.0,i,0,Hamstring injury - Expected back 19 Dec,9,0.0
 91,Pinnock,COV,DEF,4.5,0.1,a,,,39,2.2
 92,Ji-soo,BRE,DEF,4.4,0.0,a,,,0,0.0
 93,Schuster,BRE,DEF,4.3,0.3,i,0,Knock - Unknown return date,22,0.0
-94,Schade,BRE,MID,5.8,7.4,a,100,,56,2.0
+94,Schade,BRE,MID,5.8,7.3,a,100,,56,2.0
 95,O.Dango,BRE,MID,6.3,2.4,a,,,61,7.0
 96,Damsgaard,BRE,MID,5.2,0.3,a,100,,32,2.6
 97,Jensen,BRE,MID,5.4,0.1,a,100,,22,1.6
@@ -100,7 +100,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 99,Milambo,BRE,MID,5.0,0.0,a,100,,0,0.0
 100,Carvalho,BRE,MID,5.0,0.0,a,100,,17,2.2
 101,Henderson,CHE,MID,4.9,0.8,a,100,,32,1.0
-102,Yarmoliuk,BRE,MID,4.6,0.4,d,75,Concussion - 75% chance of playing,24,1.6
+102,Yarmoliuk,BRE,MID,4.6,0.3,d,75,Concussion - 75% chance of playing,24,1.6
 103,Dasilva,BRE,MID,4.8,0.0,a,100,,0,0.0
 104,Onyeka,COV,MID,4.7,0.1,a,100,,16,0.8
 105,Anthony,BRE,MID,5.9,0.3,a,,,54,5.4
@@ -110,10 +110,10 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 109,Verbruggen,BHA,GKP,4.9,27.7,a,,,82,5.0
 110,Rushworth,COV,GKP,4.4,0.8,a,,,38,2.4
 111,Steele,BHA,GKP,3.8,3.0,a,,,0,0.0
-112,Van Hecke,TOT,DEF,5.3,23.2,d,75,Illness - 75% chance of playing,72,3.0
+112,Van Hecke,TOT,DEF,5.3,23.0,d,75,Illness - 75% chance of playing,72,3.0
 113,F.Kadıoğlu,BHA,DEF,4.3,1.2,a,100,,49,4.0
 114,Boscagli,BHA,DEF,4.5,0.6,a,100,,53,1.8
-115,De Cuyper,BHA,DEF,5.7,53.4,a,,,91,3.2
+115,De Cuyper,BHA,DEF,5.7,53.5,a,,,91,3.2
 116,Dunk,BHA,DEF,4.5,1.0,i,0,Hip injury - Unknown return date,42,0.2
 117,Coppola,BHA,DEF,4.5,0.0,a,,,0,0.0
 118,Igor,BHA,DEF,4.5,0.0,u,0,Has joined Burnley permanently,0,0.0
@@ -154,7 +154,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 153,Disasi,CRY,DEF,4.4,0.1,a,100,,22,2.4
 154,Palmer,CHE,MID,9.5,16.8,a,100,,65,3.6
 155,Enzo,MCI,MID,6.8,4.1,a,,,48,5.0
-156,Neto,CHE,MID,6.5,4.5,a,,,71,6.0
+156,Neto,CHE,MID,6.5,4.6,a,,,71,6.0
 157,Estêvão,CHE,MID,6.3,1.0,a,,,30,4.0
 158,Gittens,CHE,MID,5.8,0.0,a,100,,0,0.0
 159,Caicedo,CHE,MID,5.3,1.2,d,75,Back injury - 75% chance of playing,39,5.0
@@ -328,13 +328,13 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 327,Bijol,LEE,DEF,4.9,0.5,a,,,22,0.2
 328,Struijk,BHA,DEF,4.9,0.1,a,100,,20,3.0
 329,Rodon,LEE,DEF,4.2,0.4,a,100,,10,0.4
-330,Bogle,LEE,DEF,4.9,11.8,a,100,,75,3.4
+330,Bogle,LEE,DEF,4.9,11.9,a,100,,75,3.4
 331,Gudmundsson,LEE,DEF,4.5,0.2,a,100,,50,4.4
 332,Justin,LEE,DEF,4.6,3.3,a,,,68,3.4
 333,Bornauw,LEE,DEF,4.5,0.0,u,0,Has joined Hamburg SV on loan for the rest of the season,0,0.0
 334,Muharemović,LEE,DEF,5.4,13.2,a,,,79,4.6
 335,Stach,LEE,MID,5.9,1.3,a,100,,37,0.8
-336,Okafor,LEE,MID,5.7,1.2,i,0,Thigh injury - Expected back 1 Jan,49,4.2
+336,Okafor,LEE,MID,5.7,1.1,i,0,Thigh injury - Expected back 1 Jan,49,4.2
 337,Aaronson,LEE,MID,5.1,0.3,i,0,Foot injury - Unknown return date,22,2.0
 338,Ampadu,LEE,MID,5.3,0.8,a,,,55,4.8
 339,Longstaff,LEE,MID,4.8,0.3,a,,,33,5.2
@@ -344,7 +344,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 343,James,LEE,MID,4.9,0.1,a,100,,6,0.2
 344,Gruev,LEE,MID,5.0,0.0,a,100,,2,0.2
 345,Tanaka,LEE,MID,4.9,0.3,a,,,38,2.2
-346,Calvert-Lewin,LEE,FWD,6.4,26.8,a,100,,72,6.6
+346,Calvert-Lewin,LEE,FWD,6.4,26.9,a,100,,72,6.6
 347,Nmecha,LEE,FWD,5.2,0.3,a,100,,20,1.4
 348,Piroe,LEE,FWD,5.0,0.0,u,0,Has joined West Ham United on loan for the rest of the season,0,0.0
 349,Mateo Joseph,LEE,FWD,4.4,0.0,i,0,Knee injury - Unknown return date,0,0.0
@@ -354,10 +354,10 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 353,Pecsi,LIV,GKP,4.0,0.0,u,0,Has joined TSV Hartberg on loan for the rest of the season,0,0.0
 354,Jaros,LIV,GKP,4.0,0.0,i,0,Knee injury - Unknown return date,0,0.0
 355,Davies,LIV,GKP,3.9,0.1,a,,,0,0.0
-356,Virgil,LIV,DEF,6.5,13.8,d,50,Knee injury - 50% chance of playing,56,2.6
+356,Virgil,LIV,DEF,6.5,13.7,d,50,Knee injury - 50% chance of playing,56,2.6
 357,Frimpong,LIV,DEF,5.1,1.1,a,100,,6,0.4
-358,Kerkez,LIV,DEF,5.2,1.8,a,,,43,3.6
-359,Gomez,LIV,DEF,4.9,0.0,a,100,,10,1.4
+358,Kerkez,LIV,DEF,5.2,1.7,a,,,43,3.6
+359,Gomez,LIV,DEF,4.9,0.1,a,100,,10,1.4
 360,Bradley,LIV,DEF,4.9,0.0,i,0,Knee injury - Unknown return date,0,0.0
 361,Lucky,LIV,DEF,3.9,0.1,a,,,0,0.0
 362,Jacquet,LIV,DEF,5.2,7.9,a,100,,67,4.6
@@ -377,13 +377,13 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 376,Bajcetic,LIV,MID,5.0,0.0,u,0,Has joined Celta Vigo permanently,0,0.0
 377,Munoz,LIV,MID,6.4,0.6,a,100,,43,3.2
 378,McConnell,LIV,MID,4.3,0.2,a,,,1,0.2
-379,Isak,LIV,FWD,9.3,26.6,a,100,,74,2.6
+379,Isak,LIV,FWD,9.3,26.5,a,100,,74,2.6
 380,Ekitiké,LIV,FWD,7.4,0.1,i,0,Achilles injury - Unknown return date,0,0.0
 381,Koumas,LIV,MID,4.9,0.0,a,,,14,1.0
 382,Danns,LIV,FWD,4.5,0.2,a,100,,0,0.0
 383,Elliott,LIV,MID,5.4,0.0,u,0,Has joined Valencia on loan for the rest of the season,0,0.0
 384,Donnarumma,MCI,GKP,5.4,6.4,a,,,46,2.6
-385,Trafford,LEE,GKP,5.2,10.5,a,,,77,4.6
+385,Trafford,LEE,GKP,5.2,10.6,a,,,77,4.6
 386,Bettinelli,MCI,GKP,4.4,0.0,a,,,0,0.0
 387,O'Reilly,MCI,DEF,6.2,7.5,a,100,,30,3.0
 388,Guéhi,MCI,DEF,5.9,11.5,a,100,,53,3.2
@@ -397,7 +397,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 396,Vitor Reis,MCI,DEF,4.4,0.0,a,,,1,0.0
 397,Semenyo,MCI,MID,8.1,5.3,a,100,,42,1.0
 398,Foden,MCI,MID,6.8,1.5,a,100,,25,0.8
-399,Cherki,MCI,MID,7.5,19.2,a,,,57,0.6
+399,Cherki,MCI,MID,7.5,19.1,a,,,57,0.6
 400,Doku,MCI,MID,7.4,3.2,a,100,,41,3.2
 401,Marmoush,TOT,FWD,7.0,1.7,a,100,,34,2.0
 402,Rodrigo,MCI,MID,6.5,0.0,u,0,Has joined Barcelona permanently,0,0.0
@@ -424,7 +424,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 423,Shaw,MUN,DEF,4.2,2.8,a,100,,21,1.8
 424,Amass,MUN,DEF,3.9,0.2,a,,,0,0.0
 425,Fredricson,MUN,DEF,4.0,0.0,u,0,Has joined Lausanne-Sport permanently,0,0.0
-426,B.Fernandes,MUN,MID,11.7,20.8,a,100,,71,5.2
+426,B.Fernandes,MUN,MID,11.7,20.7,a,100,,71,5.2
 427,Mbeumo,MUN,MID,7.6,12.3,a,,,60,2.8
 428,Cunha,MUN,MID,7.8,6.2,d,75,Unspecified injury - 75% chance of playing,62,3.4
 429,Rashford,MUN,MID,6.8,0.9,a,100,,15,0.8
@@ -451,7 +451,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 450,Livramento,NEW,DEF,4.8,0.1,i,0,Hamstring injury - Unknown return date,14,2.0
 451,A.Murphy,NEW,DEF,4.0,0.0,u,0,Has joined FC Kaiserslautern on loan for the rest of the season,0,0.0
 452,Bruno G.,ARS,MID,6.7,1.8,a,100,,46,3.6
-453,Barnes,NEW,MID,6.5,24.2,a,,,80,7.2
+453,Barnes,NEW,MID,6.5,24.1,a,,,80,7.2
 454,Elanga,NEW,MID,6.0,2.2,d,75,Illness - 75% chance of playing,34,2.4
 455,Tonali,TOT,MID,5.2,1.5,d,75,Unspecified injury - 75% chance of playing,42,1.6
 456,J.Ramsey,NEW,MID,4.8,0.1,a,100,,18,2.4
@@ -462,7 +462,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 461,Touré,NEW,MID,5.6,0.1,a,100,,12,0.2
 462,Steur,NEW,MID,4.6,0.0,a,100,,14,0.2
 463,Woltemade,NEW,FWD,5.9,0.4,u,0,Has joined Juventus on loan for the rest of the season,4,0.0
-464,Wissa,NEW,FWD,5.7,6.1,a,,,25,0.6
+464,Wissa,NEW,FWD,5.7,6.0,a,,,25,0.6
 465,Osula,NEW,FWD,5.8,0.5,a,100,,29,2.2
 466,Neave,NEW,FWD,4.5,0.3,u,0,Has joined Wolves on loan for the rest of the season,0,0.0
 467,Sels,NFO,GKP,4.9,1.2,a,,,36,2.6
@@ -502,7 +502,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 501,Danso,SUN,DEF,5.0,0.1,a,100,,12,2.2
 502,Robertson,TOT,DEF,4.3,3.2,a,100,,57,3.8
 503,Van de Ven,TOT,DEF,5.0,3.7,a,100,,41,2.0
-504,Vuskovic,BHA,DEF,5.5,13.7,a,100,,89,3.8
+504,Vuskovic,BHA,DEF,5.5,13.8,a,100,,89,3.8
 505,Spence,TOT,DEF,4.5,0.2,u,0,Has joined Internazionale permanently,0,0.0
 506,Udogie,TOT,DEF,4.4,0.3,a,100,,20,2.0
 507,Phillips,TOT,DEF,4.5,0.0,u,0,Has joined Middlesbrough permanently,0,0.0
@@ -599,7 +599,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 598,Elvedi,LEE,DEF,4.5,0.5,a,100,,53,5.4
 599,Cherif,COV,FWD,5.0,0.3,a,,,24,1.2
 600,Osman,BHA,MID,4.9,0.0,a,,,5,0.4
-601,Williams-Barnett,TOT,MID,4.4,0.7,a,,,22,4.0
+601,Williams-Barnett,TOT,MID,4.4,0.6,a,,,22,4.0
 602,Humphreys,IPS,MID,4.5,0.0,u,0,Has joined Huddersfield Town on loan for the rest of the season,0,0.0
 603,Lienou,LEE,DEF,4.0,0.1,a,,,0,0.0
 604,Cresswell,LEE,MID,4.4,0.1,a,,,0,0.0
