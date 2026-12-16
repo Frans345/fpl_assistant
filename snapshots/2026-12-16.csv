@@ -58,7 +58,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 57,Petrović,BOU,GKP,4.5,3.7,a,,,47,3.4
 58,Forster,BOU,GKP,3.9,2.9,a,,,0,0.0
 59,Dennis,BOU,GKP,4.0,0.1,u,0,Has joined MK Dons permanently,0,0.0
-60,Hill,BOU,DEF,5.9,11.0,a,,,77,7.0
+60,Hill,BOU,DEF,5.9,11.1,a,,,77,7.0
 61,Truffert,BOU,DEF,5.4,3.4,a,,,46,2.6
 62,Diakité,BOU,DEF,4.9,0.1,a,,,6,0.4
 63,Milosavljević,BOU,DEF,4.9,0.0,a,100,,0,0.0
@@ -110,7 +110,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 109,Verbruggen,BHA,GKP,4.9,27.7,a,,,82,5.0
 110,Rushworth,COV,GKP,4.4,0.8,a,,,38,2.4
 111,Steele,BHA,GKP,3.8,3.0,a,,,0,0.0
-112,Van Hecke,TOT,DEF,5.3,23.3,d,75,Illness - 75% chance of playing,72,3.0
+112,Van Hecke,TOT,DEF,5.3,23.2,d,75,Illness - 75% chance of playing,72,3.0
 113,F.Kadıoğlu,BHA,DEF,4.3,1.2,a,100,,49,4.0
 114,Boscagli,BHA,DEF,4.5,0.6,a,100,,53,1.8
 115,De Cuyper,BHA,DEF,5.7,53.4,a,,,91,3.2
@@ -332,7 +332,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 331,Gudmundsson,LEE,DEF,4.5,0.2,a,100,,50,4.4
 332,Justin,LEE,DEF,4.6,3.3,a,,,68,3.4
 333,Bornauw,LEE,DEF,4.5,0.0,u,0,Has joined Hamburg SV on loan for the rest of the season,0,0.0
-334,Muharemović,LEE,DEF,5.4,13.1,a,,,79,4.6
+334,Muharemović,LEE,DEF,5.4,13.2,a,,,79,4.6
 335,Stach,LEE,MID,5.9,1.3,a,100,,37,0.8
 336,Okafor,LEE,MID,5.7,1.2,i,0,Thigh injury - Expected back 1 Jan,49,4.2
 337,Aaronson,LEE,MID,5.1,0.3,i,0,Foot injury - Unknown return date,22,2.0
@@ -377,7 +377,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 376,Bajcetic,LIV,MID,5.0,0.0,u,0,Has joined Celta Vigo permanently,0,0.0
 377,Munoz,LIV,MID,6.4,0.6,a,100,,43,3.2
 378,McConnell,LIV,MID,4.3,0.2,a,,,1,0.2
-379,Isak,LIV,FWD,9.3,26.7,a,100,,74,2.6
+379,Isak,LIV,FWD,9.3,26.6,a,100,,74,2.6
 380,Ekitiké,LIV,FWD,7.4,0.1,i,0,Achilles injury - Unknown return date,0,0.0
 381,Koumas,LIV,MID,4.9,0.0,a,,,14,1.0
 382,Danns,LIV,FWD,4.5,0.2,a,100,,0,0.0
@@ -570,7 +570,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 569,Gonzalo,FUL,FWD,5.6,2.2,a,,,28,0.8
 570,Palacios,FUL,MID,5.2,0.1,a,,,24,1.0
 571,Florentino,IPS,MID,4.8,0.1,a,100,,34,2.8
-572,Tzolakis,HUL,GKP,4.7,14.3,a,,,84,7.0
+572,Tzolakis,HUL,GKP,4.7,14.4,a,,,84,7.0
 573,Sanchez,BOU,DEF,4.3,0.1,i,0,Ankle injury - Unknown return date,1,0.0
 574,Hjertø-Dahl,HUL,MID,4.7,0.0,a,,,4,0.6
 575,Yirenkyi,COV,MID,4.6,0.1,a,100,,20,0.2
@@ -596,7 +596,7 @@ id,name,team,position,price,selected_by_percent,status,chance_of_playing_next_ro
 595,Gozo,CRY,MID,4.8,0.0,a,,,3,0.2
 596,Ruggeri,AVL,DEF,4.3,0.0,a,100,,6,0.0
 597,Suzuki,AVL,GKP,5.1,3.9,a,,,48,3.4
-598,Elvedi,LEE,DEF,4.5,0.4,a,100,,53,5.4
+598,Elvedi,LEE,DEF,4.5,0.5,a,100,,53,5.4
 599,Cherif,COV,FWD,5.0,0.3,a,,,24,1.2
 600,Osman,BHA,MID,4.9,0.0,a,,,5,0.4
 601,Williams-Barnett,TOT,MID,4.4,0.7,a,,,22,4.0
